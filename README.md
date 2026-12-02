@@ -66,6 +66,11 @@ Desktop).
    - macOS/Linux: `./install.sh`
    - Windows (PowerShell): `.\install.ps1`
 
+   Run this on **every** computer: it generates `host/host-wrapper.cmd`
+   (or `.sh`) and the native host manifest with that computer's paths,
+   which is why they are not in the repository. To build or fix them by
+   hand, see [docs/NATIVE-HOST-SETUP.md](docs/NATIVE-HOST-SETUP.md).
+
 3. Load the extension in Firefox:
    - Go to `about:debugging#/runtime/this-firefox`
    - Click **Load Temporary Add-on...**
@@ -191,6 +196,10 @@ before each re-sign, then `npm run sign` again and reinstall the new
   explicit error there rather than appearing to silently do nothing.
 
 ## Troubleshooting
+
+For native host errors (`No such native application`, a badge stuck on
+OFF or ERR, setting up a second computer), see
+[docs/NATIVE-HOST-SETUP.md](docs/NATIVE-HOST-SETUP.md).
 
 - **"Could not reach the Firefox native host bridge"** — Firefox isn't
   open, the extension isn't loaded, or it hasn't connected yet. Check the
